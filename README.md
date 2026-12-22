@@ -101,6 +101,7 @@ Deux boutons indépendants ont été ajoutés sous la grille du tableau de bord 
 
 **CAB**
 
+
 ![CAB](Screenshots/tp04_cab.png)
 
 **Pop-up**
@@ -115,4 +116,25 @@ Deux boutons indépendants ont été ajoutés sous la grille du tableau de bord 
 **BaseAdapter**
 
 ![BaseAdapter](Screenshots/tp05_base_adapter.png)
+### Captures d'écran TP07
+
+**Tableau de bord (MaterialCardView)**
+
+![Tableau de bord TP07](Screenshots/tp07_dashboard.png)
+
+**Bouton Valider l'appel (MaterialButton)**
+
+![Bouton Material](Screenshots/tp07_bouton.png)
  
+---
+**0 %**
+
+![0 pourcent](Screenshots/tp08_0.png)
+
+**75 %**
+
+![75 pourcent](Screenshots/tp08_75.png)
+
+**100 %**
+
+![100 pourcent](Screenshots/tp08_100.png)
