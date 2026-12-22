@@ -6,4 +6,6 @@
     </style>
 
     <style name="Theme.PresenceManager" parent="Base.Theme.PresenceManager">
+        <item name="colorPrimary">@color/navy</item>
+        <item name="colorSecondary">@color/red</item>
     </style></resources>

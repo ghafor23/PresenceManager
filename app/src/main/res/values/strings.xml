@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">PresenceManager</string>
+    <string name="dashboard_title">Tableau de bord</string>
+    <string name="validate_attendance">Valider l’appel</string>
 </resources>
